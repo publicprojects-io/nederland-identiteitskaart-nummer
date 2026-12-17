@@ -1,0 +1,45 @@
+{
+  "identifier": "nederland-identiteitskaart-nummer",
+  "crate": "nederland-identiteitskaart-nummer",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "IZR123456",
+      "expected": "Ok",
+      "compact": "IZR123456"
+    },
+    {
+      "id": "TV-2",
+      "input": "IZR12345",
+      "expected": "Length",
+      "compact": "IZR12345"
+    },
+    {
+      "id": "TV-3",
+      "input": "0ZR123456",
+      "expected": "Structure",
+      "compact": "0ZR123456"
+    },
+    {
+      "id": "TV-4",
+      "input": "§ZR123456",
+      "expected": "Characters",
+      "compact": "§ZR123456"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "IZR123456",
+      "compact": "IZR123456"
+    }
+  ]
+}

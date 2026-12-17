@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/nederland-identiteitskaart-nummer-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/nederland-identiteitskaart-nummer-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/nederland-identiteitskaart-nummer-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Dutch identity card](https://en.wikipedia.org/wiki/Dutch_identity_card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`nederland-identiteitskaart-nummer-c`](nederland-identiteitskaart-nummer-c/) | [README](nederland-identiteitskaart-nummer-c/README.md) | [spec](nederland-identiteitskaart-nummer-c/spec/index.md) |
-| C++ | [`nederland-identiteitskaart-nummer-cpp`](nederland-identiteitskaart-nummer-cpp/) | [README](nederland-identiteitskaart-nummer-cpp/README.md) | [spec](nederland-identiteitskaart-nummer-cpp/spec/index.md) |
-| C# | [`nederland-identiteitskaart-nummer-csharp`](nederland-identiteitskaart-nummer-csharp/) | [README](nederland-identiteitskaart-nummer-csharp/README.md) | [spec](nederland-identiteitskaart-nummer-csharp/spec/index.md) |
-| Elixir | [`nederland-identiteitskaart-nummer-elixir`](nederland-identiteitskaart-nummer-elixir/) | [README](nederland-identiteitskaart-nummer-elixir/README.md) | [spec](nederland-identiteitskaart-nummer-elixir/spec/index.md) |
-| Go | [`nederland-identiteitskaart-nummer-go`](nederland-identiteitskaart-nummer-go/) | [README](nederland-identiteitskaart-nummer-go/README.md) | [spec](nederland-identiteitskaart-nummer-go/spec/index.md) |
-| Java | [`nederland-identiteitskaart-nummer-java`](nederland-identiteitskaart-nummer-java/) | [README](nederland-identiteitskaart-nummer-java/README.md) | [spec](nederland-identiteitskaart-nummer-java/spec/index.md) |
-| JavaScript | [`nederland-identiteitskaart-nummer-javascript`](nederland-identiteitskaart-nummer-javascript/) | [README](nederland-identiteitskaart-nummer-javascript/README.md) | [spec](nederland-identiteitskaart-nummer-javascript/spec/index.md) |
-| Kotlin | [`nederland-identiteitskaart-nummer-kotlin`](nederland-identiteitskaart-nummer-kotlin/) | [README](nederland-identiteitskaart-nummer-kotlin/README.md) | [spec](nederland-identiteitskaart-nummer-kotlin/spec/index.md) |
-| PHP | [`nederland-identiteitskaart-nummer-php`](nederland-identiteitskaart-nummer-php/) | [README](nederland-identiteitskaart-nummer-php/README.md) | [spec](nederland-identiteitskaart-nummer-php/spec/index.md) |
-| Python | [`nederland-identiteitskaart-nummer-python`](nederland-identiteitskaart-nummer-python/) | [README](nederland-identiteitskaart-nummer-python/README.md) | [spec](nederland-identiteitskaart-nummer-python/spec/index.md) |
-| Ruby | [`nederland-identiteitskaart-nummer-ruby`](nederland-identiteitskaart-nummer-ruby/) | [README](nederland-identiteitskaart-nummer-ruby/README.md) | [spec](nederland-identiteitskaart-nummer-ruby/spec/index.md) |
-| Rust | [`nederland-identiteitskaart-nummer-rust`](nederland-identiteitskaart-nummer-rust/) | [README](nederland-identiteitskaart-nummer-rust/README.md) | [spec](nederland-identiteitskaart-nummer-rust/spec/index.md) |
-| Swift | [`nederland-identiteitskaart-nummer-swift`](nederland-identiteitskaart-nummer-swift/) | [README](nederland-identiteitskaart-nummer-swift/README.md) | [spec](nederland-identiteitskaart-nummer-swift/spec/index.md) |
-| TypeScript | [`nederland-identiteitskaart-nummer-typescript`](nederland-identiteitskaart-nummer-typescript/) | [README](nederland-identiteitskaart-nummer-typescript/README.md) | [spec](nederland-identiteitskaart-nummer-typescript/spec/index.md) |
-| Zig | [`nederland-identiteitskaart-nummer-zig`](nederland-identiteitskaart-nummer-zig/) | [README](nederland-identiteitskaart-nummer-zig/README.md) | [spec](nederland-identiteitskaart-nummer-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/nederland-identiteitskaart-nummer`](https://github.com/publicprojects-io/nederland-identiteitskaart-nummer),
+administered by the `publicprojects-io/nederland-identiteitskaart-nummer-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
