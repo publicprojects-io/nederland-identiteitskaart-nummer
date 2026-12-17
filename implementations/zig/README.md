@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `nederland_identiteitskaart_nummer`:
 
 ```sh
-zig fetch --save=nederland_identiteitskaart_nummer https://github.com/publicprojects-io/nederland-identiteitskaart-nummer/releases/download/implementations/zig/v0.1.0/nederland-identiteitskaart-nummer-with-zig-0.1.0.tar.gz
+zig fetch --save=nederland_identiteitskaart_nummer https://github.com/publicprojects-io/nederland-identiteitskaart-nummer/releases/download/implementations/zig/v0.1.1/nederland-identiteitskaart-nummer-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

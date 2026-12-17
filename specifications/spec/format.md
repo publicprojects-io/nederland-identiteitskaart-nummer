@@ -1,7 +1,7 @@
 ---
 title: "Format: National Identity Card Number (Netherlands)"
 identifier: nederland-identiteitskaart-nummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

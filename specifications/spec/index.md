@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identity Card Number (Netherlands)"
 identifier: nederland-identiteitskaart-nummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identity Card Number — Identiteitskaart-nummer |
 | Country | Netherlands (Nederland), ISO 3166 code `NL` |
 | Slug | `nederland-identiteitskaart-nummer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`nederland-identiteitskaart-nummer`](https://github.com/publicprojects-io/nederland-identiteitskaart-nummer/tree/main/implementations/rust) (Rust) |
 
